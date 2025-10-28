@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Credentials / Secrets (specific patterns)
+# Google service account JSONs (do NOT commit)
+law-scraper-*.json
+*service-account*.json
+*credentials*.json
+
+# Local data
+*.sqlite
+*.db
+*.csv
+people_newgen.csv
+
+# VS Code
+.vscode/
